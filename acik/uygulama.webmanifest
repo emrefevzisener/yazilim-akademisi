@@ -1,0 +1,71 @@
+{
+ "id": "/",
+ "name": "Yazılım Akademim",
+ "short_name": "Akademim",
+ "description": "Kişisel yazılım akademin",
+ "lang": "tr",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#101214",
+ "categories": [
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "/acik/simge-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/acik/simge-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/acik/simge-dolu-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/acik/simge-dolu-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "/acik/ekran-telefon.png",
+   "sizes": "780x1688",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Ders ekranı"
+  },
+  {
+   "src": "/acik/ekran-bilgisayar.png",
+   "sizes": "1280x800",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "Bugün ekranı"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Tekrar kartları",
+   "url": "/#tekrar"
+  },
+  {
+   "name": "Kod atölyesi",
+   "url": "/#atolye"
+  },
+  {
+   "name": "Mentor",
+   "url": "/#mentor"
+  }
+ ]
+}

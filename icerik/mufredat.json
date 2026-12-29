@@ -1,0 +1,1317 @@
+{
+"hat": {
+"T": [
+"Başlangıç",
+"#101214",
+"#ffffff"
+],
+"C": [
+"C#",
+"#e6261f",
+"#ffffff"
+],
+"V": [
+"Veritabanı",
+"#ffb400",
+"#101214"
+],
+"F": [
+"Ön yüz",
+"#0a5cff",
+"#ffffff"
+],
+"B": [
+"Sunucu",
+"#007a45",
+"#ffffff"
+],
+"M": [
+"Mobil ve masaüstü",
+"#7b3fe4",
+"#ffffff"
+],
+"Y": [
+"Yapay zekâ",
+"#c9156f",
+"#ffffff"
+],
+"U": [
+"Ustalık",
+"#00707c",
+"#ffffff"
+],
+"X": [
+"Uzmanlık",
+"#9a4a00",
+"#ffffff"
+]
+},
+"asama": [
+{
+"id": "a0",
+"hat": "T",
+"ad": "Başlangıç",
+"hedef": "Programın nasıl çalıştığını, araçlarını ve nasıl düşüneceğini öğrenirsin.",
+"proje": "",
+"ders": [
+{
+"id": "a0-1",
+"ad": "Bir program nasıl çalışır?",
+"hedef": "Yazdığın satırların çalışan bir programa nasıl dönüştüğünü kendi cümlenle anlatabilirsin."
+},
+{
+"id": "a0-2",
+"ad": "Bir uygulamanın parçaları",
+"hedef": "Herhangi bir uygulamaya bakıp ekran, sunucu ve veritabanı kısımlarını ayırabilirsin."
+},
+{
+"id": "a0-3",
+"ad": "Çalışma masanı kur",
+"hedef": "Visual Studio'da proje açar, çalıştırır, terminalden aynı işi yapar ve ilk Git kaydını alırsın."
+},
+{
+"id": "a0-4",
+"ad": "Programcı gibi düşünmek",
+"hedef": "Bir problemi parçalar, hata mesajını okur ve yapay zekâdan öğrenerek yararlanırsın."
+}
+]
+},
+{
+"id": "a1",
+"hat": "C",
+"ad": "C# temelleri",
+"hedef": "Kendi verisini saklayan tam bir konsol programı yazarsın.",
+"proje": "harcama",
+"ders": [
+{
+"id": "a1-1",
+"ad": "Değişkenler ve tipler",
+"hedef": "Bilgiyi doğru tipte saklar, para için neden decimal kullanıldığını bilirsin."
+},
+{
+"id": "a1-2",
+"ad": "Metinler ve kullanıcıdan bilgi almak",
+"hedef": "Kullanıcıdan güvenle bilgi alır, düzgün biçimde yazdırırsın."
+},
+{
+"id": "a1-3",
+"ad": "Kararlar: if ve switch",
+"hedef": "Program koşula göre farklı yol seçer; sınır değerlerini doğru kurarsın."
+},
+{
+"id": "a1-4",
+"ad": "Döngüler: aynı işi tekrar yapmak",
+"hedef": "for, while ve foreach arasından doğru olanı seçer, sonsuz döngüden kaçınırsın."
+},
+{
+"id": "a1-5",
+"ad": "Diziler ve listeler",
+"hedef": "Çok sayıda kaydı tek listede tutar, ekler, siler, arar ve özetlersin."
+},
+{
+"id": "a1-6",
+"ad": "Metotlar: işi parçalara böl",
+"hedef": "Tekrarlanan ya da uzayan işi adı olan bir metoda taşırsın."
+},
+{
+"id": "a1-7",
+"ad": "Hata ayıklama ve istisnalar",
+"hedef": "Breakpoint ile programı durdurup içine bakar, beklenen hataları try-catch ile yakalarsın."
+},
+{
+"id": "a1-8",
+"ad": "Proje: Harcama Takip'i bitir",
+"hedef": "Verisini dosyada saklayan, menülü, parçalara ayrılmış ilk tam programını tamamlarsın."
+}
+]
+},
+{
+"id": "a2",
+"hat": "C",
+"ad": "Nesneler ve ileri C#",
+"hedef": "Büyüyen kodu sınıflara böler, Excel okuyan bir bütçe programı yazarsın.",
+"proje": "butce",
+"ders": [
+{
+"id": "a2-1",
+"ad": "Sınıf ve nesne",
+"hedef": "Birlikte duran veriyi ve davranışı tek bir sınıfta toplar, ondan nesneler üretirsin.",
+"kav": "class, new, alan, constructor, this",
+"uyg": "Harcama Takip'teki listeyi HarcamaDefteri sınıfına taşı"
+},
+{
+"id": "a2-2",
+"ad": "Kapsülleme ve property",
+"hedef": "Sınıfın içini koruyup yalnız gerekli kapıları açarsın",
+"kav": "public, private, property, init, doğrulama",
+"uyg": "Eksi tutarı kabul etmeyen bir Odeme sınıfı yaz"
+},
+{
+"id": "a2-3",
+"ad": "Interface: sözleşme",
+"hedef": "Neyin yapılacağını nasıldan ayırırsın",
+"kav": "interface, uygulama, polymorphism",
+"uyg": "IKayitYeri: dosyaya ve belleğe kaydeden iki sınıf"
+},
+{
+"id": "a2-4",
+"ad": "Kalıtım mı, birleştirme mi?",
+"hedef": "Kalıtımı ve composition'ı doğru yerde kullanırsın",
+"kav": "inheritance, composition, abstract, override",
+"uyg": "Bildirim sistemi: e-posta ve ekran bildirimi"
+},
+{
+"id": "a2-5",
+"ad": "Generic: tipten bağımsız kod",
+"hedef": "Aynı kodu farklı tipler için bir kez yazarsın",
+"kav": "T, generic metot, where kısıtı",
+"uyg": "Depo<T> sınıfı yaz"
+},
+{
+"id": "a2-6",
+"ad": "Func, Action ve lambda",
+"hedef": "Kuralı değişken gibi taşırsın",
+"kav": "lambda, Func, Action, delegate",
+"uyg": "Süzme kuralını dışarıdan alan bir rapor"
+},
+{
+"id": "a2-7",
+"ad": "LINQ derinlemesine",
+"hedef": "Listelere zincirleme sorular sorarsın",
+"kav": "Where, Select, GroupBy, Join, ertelenmiş çalışma",
+"uyg": "Ekonomik koda göre harcama raporu"
+},
+{
+"id": "a2-8",
+"ad": "async ve await",
+"hedef": "Beklerken donmayan program yazarsın",
+"kav": "Task, await, eşzamanlılık, iptal",
+"uyg": "Üç dosyayı aynı anda oku ve süreyi ölç"
+},
+{
+"id": "a2-9",
+"ad": "Dosya, CSV ve Excel",
+"hedef": "Gerçek iş dosyalarını okuyup yazarsın",
+"kav": "StreamReader, CSV, NuGet, ClosedXML",
+"uyg": "Excel'den harcama listesi içe aktar"
+},
+{
+"id": "a2-10",
+"ad": "Çok projeli çözüm",
+"hedef": "Kodu katmanlara ve projelere ayırırsın",
+"kav": "solution, sınıf kütüphanesi, referans, namespace",
+"uyg": "Kural, kayıt ve ekranı üç projeye böl"
+},
+{
+"id": "a2-11",
+"ad": "İlk birim testlerin",
+"hedef": "Kodun doğruluğunu kodla denetlersin",
+"kav": "xUnit, Fact, Theory, Arrange-Act-Assert",
+"uyg": "Limit hesabına 6 test yaz"
+},
+{
+"id": "a2-12",
+"ad": "Proje: Bütçe Takip Sistemi",
+"hedef": "Excel okuyup yıl sonu tahmini üreten programı bitirirsin",
+"kav": "katmanlar, tahmin, rapor, test",
+"uyg": "Aylık harcamadan 2027 projeksiyonu çıkar"
+}
+]
+},
+{
+"id": "a3",
+"hat": "V",
+"ad": "Veritabanı ve SQL",
+"hedef": "Sağlam tablolar tasarlar, SQL Server ve PostgreSQL'e doğru soruları sorarsın.",
+"proje": "satinalma",
+"ders": [
+{
+"id": "a3-1",
+"ad": "Tablo, satır ve anahtar",
+"hedef": "Veriyi neden tabloda tuttuğumuzu ve anahtarı anlarsın",
+"kav": "tablo, sütun, primary key, veri tipi",
+"uyg": "firmalar ve teklifler tablolarını oluştur"
+},
+{
+"id": "a3-2",
+"ad": "SELECT ile sormak",
+"hedef": "İstediğin satır ve sütunu getirirsin",
+"kav": "SELECT, WHERE, ORDER BY, LIKE, NULL",
+"uyg": "Geçerli teklifleri ucuzdan pahalıya listele"
+},
+{
+"id": "a3-3",
+"ad": "Ekle, güncelle, sil",
+"hedef": "Veriyi güvenle değiştirirsin",
+"kav": "INSERT, UPDATE, DELETE, WHERE unutma tuzağı",
+"uyg": "Önce SELECT, sonra UPDATE alışkanlığı"
+},
+{
+"id": "a3-4",
+"ad": "JOIN: tabloları birleştir",
+"hedef": "İlişkili tablolardan tek sonuç alırsın",
+"kav": "INNER JOIN, LEFT JOIN, foreign key",
+"uyg": "Teklif vermeyen firmaları bul"
+},
+{
+"id": "a3-5",
+"ad": "Grupla ve özetle",
+"hedef": "Rapor sorguları yazarsın",
+"kav": "GROUP BY, HAVING, SUM, COUNT, tarih grupları",
+"uyg": "Birim ve aya göre harcama raporu"
+},
+{
+"id": "a3-6",
+"ad": "İyi tablo tasarımı",
+"hedef": "Tekrarsız, büyümeye uygun şema kurarsın",
+"kav": "normalizasyon, 1-N, N-N, kısıtlar",
+"uyg": "İhale sürecinin şemasını çiz"
+},
+{
+"id": "a3-7",
+"ad": "İndeks ve hız",
+"hedef": "Yavaş sorgunun nedenini bulup düzeltirsin",
+"kav": "indeks, sorgu planı, EXPLAIN",
+"uyg": "100 bin satırda önce ve sonra ölç"
+},
+{
+"id": "a3-8",
+"ad": "Transaction: ya hep ya hiç",
+"hedef": "Yarım kalan işlemi önlersin",
+"kav": "BEGIN, COMMIT, ROLLBACK, kilit",
+"uyg": "Ödenekten düş ve tahakkuk yaz: tek işlem"
+},
+{
+"id": "a3-9",
+"ad": "Alt sorgu, CTE ve pencere",
+"hedef": "Karmaşık raporu okunur parçalara bölersin",
+"kav": "WITH, ROW_NUMBER, SUM OVER",
+"uyg": "Her ihalenin en düşük geçerli teklifini bul"
+},
+{
+"id": "a3-10",
+"ad": "C#'tan bağlanmak ve SQL injection",
+"hedef": "Parametreli sorguyla güvenli bağlanırsın",
+"kav": "ADO.NET, Dapper, parametre, bağlantı dizesi",
+"uyg": "Saldırıyı dene, sonra kapat"
+},
+{
+"id": "a3-11",
+"ad": "Entity Framework Core",
+"hedef": "Nesnelerle çalışır, SQL'i takip edersin",
+"kav": "DbContext, migration, Include, N+1",
+"uyg": "Bütçe Takip'i veritabanına taşı"
+},
+{
+"id": "a3-12",
+"ad": "Proje: Satın Alma Veritabanı",
+"hedef": "Teklif, sözleşme ve ödemeyi izleyen tam şemayı kurarsın",
+"kav": "şema, rapor, yedek, yetki",
+"uyg": "10 rapor sorgusu ve yedekten dönme denemesi"
+}
+]
+},
+{
+"id": "a4",
+"hat": "F",
+"ad": "Web'in temeli",
+"hedef": "HTML, CSS ve JavaScript ile telefonda da düzgün çalışan sayfalar yaparsın.",
+"proje": "pwa",
+"ders": [
+{
+"id": "a4-1",
+"ad": "HTML: sayfanın iskeleti",
+"hedef": "Anlamlı etiketlerle sayfa kurarsın",
+"kav": "etiket, öznitelik, header, main, section",
+"uyg": "Kendi tanıtım sayfanı yaz"
+},
+{
+"id": "a4-2",
+"ad": "Formlar",
+"hedef": "Kullanıcıdan düzgün ve erişilebilir bilgi alırsın",
+"kav": "input, label, doğrulama, submit",
+"uyg": "Teklif giriş formu"
+},
+{
+"id": "a4-3",
+"ad": "CSS: renk, yazı ve kutu",
+"hedef": "Her öğenin bir kutu olduğunu görür, ona yön verirsin",
+"kav": "seçici, kutu modeli, margin, padding",
+"uyg": "Kart görünümü tasarla"
+},
+{
+"id": "a4-4",
+"ad": "Flexbox ve grid",
+"hedef": "Öğeleri yan yana ve ızgarada yerleştirirsin",
+"kav": "flex, grid, gap, hizalama",
+"uyg": "Ürün listesi yerleşimi"
+},
+{
+"id": "a4-5",
+"ad": "Telefona uyum",
+"hedef": "Aynı sayfa her ekranda düzgün görünür",
+"kav": "media query, minmax, dokunma hedefi",
+"uyg": "Tabloyu telefonda karta dönüştür"
+},
+{
+"id": "a4-6",
+"ad": "JavaScript'e geçiş",
+"hedef": "C# bilginle JS'i hızla öğrenirsin",
+"kav": "let, const, ===, dizi metotları, fonksiyon",
+"uyg": "Harcama özetini JS ile yaz"
+},
+{
+"id": "a4-7",
+"ad": "DOM: sayfayı kodla değiştir",
+"hedef": "Sayfaya öğe ekler, siler, güncellersin",
+"kav": "querySelector, textContent, createElement, XSS",
+"uyg": "Yapılacaklar listesi"
+},
+{
+"id": "a4-8",
+"ad": "Olaylar ve durum",
+"hedef": "Tıklamaya tepki veren, durumu tutarlı sayfa yazarsın",
+"kav": "addEventListener, olay akışı, durum → çizim",
+"uyg": "Süzgeçli liste"
+},
+{
+"id": "a4-9",
+"ad": "fetch ile sunucudan veri",
+"hedef": "API'den veri alır, hatayı gösterirsin",
+"kav": "fetch, async, JSON, HTTP durum kodları",
+"uyg": "Yükleniyor, hata ve boş durumlarını yap"
+},
+{
+"id": "a4-10",
+"ad": "Tarayıcıda kayıt",
+"hedef": "Veriyi cihazda saklarsın",
+"kav": "localStorage, IndexedDB, çevrimdışı",
+"uyg": "Taslak kaydetme"
+},
+{
+"id": "a4-11",
+"ad": "Erişilebilirlik ve hız",
+"hedef": "Herkesin kullanabildiği hızlı sayfa yaparsın",
+"kav": "kontrast, klavye, Lighthouse, görsel boyutu",
+"uyg": "Sayfanı denetle, 5 sorunu düzelt"
+},
+{
+"id": "a4-12",
+"ad": "Proje: Telefona kurulan takip uygulaması",
+"hedef": "Çevrimdışı da açılan bir PWA yayınlarsın",
+"kav": "manifest, service worker, GitHub Pages",
+"uyg": "Harcama Takip'i telefona kur"
+}
+]
+},
+{
+"id": "a5",
+"hat": "B",
+"ad": "Sunucu: ASP.NET Core",
+"hedef": "Üyelik, yetki ve veritabanı olan gerçek bir sunucu yazarsın.",
+"proje": "medical",
+"ders": [
+{
+"id": "a5-1",
+"ad": "HTTP nasıl konuşur?",
+"hedef": "İstek ve yanıtı satır satır okursun",
+"kav": "GET, POST, durum kodu, başlık, gövde",
+"uyg": "Tarayıcı Network sekmesinde bir isteği incele"
+},
+{
+"id": "a5-2",
+"ad": "İlk API'n",
+"hedef": "Minimal API ile çalışan uç noktalar yazarsın",
+"kav": "MapGet, MapPost, route, Results",
+"uyg": "Harcama API'si"
+},
+{
+"id": "a5-3",
+"ad": "Katmanlar ve bağımlılık verme",
+"hedef": "Kodu sınanabilir parçalara ayırırsın",
+"kav": "servis, DI, yaşam süresi, repository",
+"uyg": "İş kuralını servise taşı"
+},
+{
+"id": "a5-4",
+"ad": "Doğrulama ve hata yanıtı",
+"hedef": "Hatalı isteğe anlaşılır yanıt verirsin",
+"kav": "DTO, validation, ProblemDetails",
+"uyg": "Eksik alanları tek yanıtta bildir"
+},
+{
+"id": "a5-5",
+"ad": "EF Core ile kalıcı API",
+"hedef": "API'ni veritabanına bağlarsın",
+"kav": "DbContext, migration, sayfalama",
+"uyg": "Listeleme, arama ve sayfalama"
+},
+{
+"id": "a5-6",
+"ad": "MVC ve Razor",
+"hedef": "Sunucuda üretilen sayfalar yazarsın",
+"kav": "Controller, View, model binding",
+"uyg": "MedicalStore ürün sayfası"
+},
+{
+"id": "a5-7",
+"ad": "Kimlik: giriş ve şifre",
+"hedef": "Şifreyi doğru saklar, oturum açarsın",
+"kav": "hash, cookie, JWT, Identity",
+"uyg": "Kayıt ve giriş akışı"
+},
+{
+"id": "a5-8",
+"ad": "Yetki ve roller",
+"hedef": "Kimin neyi yapabileceğini sunucuda denetlersin",
+"kav": "rol, policy, kaynak sahipliği",
+"uyg": "Başkasının siparişini açma denemesi"
+},
+{
+"id": "a5-9",
+"ad": "Dosya yükleme",
+"hedef": "Dosyayı güvenle alır ve sunarsın",
+"kav": "boyut, içerik denetimi, saklama yeri",
+"uyg": "Ürün görseli yükleme"
+},
+{
+"id": "a5-10",
+"ad": "Arka plan işleri ve e-posta",
+"hedef": "Zamanlanmış iş ve bildirim yazarsın",
+"kav": "BackgroundService, kuyruk, SMTP",
+"uyg": "Geciken ödeme hatırlatması"
+},
+{
+"id": "a5-11",
+"ad": "Günlük, izleme ve ayarlar",
+"hedef": "Canlıda ne olduğunu görürsün",
+"kav": "ILogger, appsettings, secret, health check",
+"uyg": "Hataları izlenebilir yap"
+},
+{
+"id": "a5-12",
+"ad": "Proje: Tıbbi malzeme mağazası",
+"hedef": "Ürün, sepet, sipariş ve yönetim panelini bitirirsin",
+"kav": "katmanlar, yetki, test, yayın",
+"uyg": "MedicalStore'u baştan kendin yaz"
+}
+]
+},
+{
+"id": "a6",
+"hat": "U",
+"ad": "Ekip gibi çalışmak",
+"hedef": "Git dalları, test, temiz kod ve güvenlik alışkanlıkları kazanırsın.",
+"proje": "",
+"ders": [
+{
+"id": "a6-1",
+"ad": "Git dalları ve pull request",
+"hedef": "Değişikliğini ayrı dalda yapıp gözden geçirtirsin",
+"kav": "branch, merge, çakışma, PR",
+"uyg": "Bilerek çakışma çıkar ve çöz"
+},
+{
+"id": "a6-2",
+"ad": "Temiz kod",
+"hedef": "Altı ay sonra da okunan kod yazarsın",
+"kav": "adlandırma, küçük metot, yorum, tekrar",
+"uyg": "Eski kodundan 100 satırı yenile"
+},
+{
+"id": "a6-3",
+"ad": "SOLID, örneklerle",
+"hedef": "Değişikliğe dayanıklı sınıflar tasarlarsın",
+"kav": "tek sorumluluk, açık-kapalı, bağımlılığı çevirme",
+"uyg": "Tek dev sınıfı üçe böl"
+},
+{
+"id": "a6-4",
+"ad": "Test stratejisi",
+"hedef": "Neyi, hangi testle denetleyeceğini seçersin",
+"kav": "birim, entegrasyon, uçtan uca, sahte nesne",
+"uyg": "Sipariş akışına entegrasyon testi"
+},
+{
+"id": "a6-5",
+"ad": "Güvenlik 1: saldırgan gibi düşün",
+"hedef": "En sık açıkları tanır ve kapatırsın",
+"kav": "OWASP, injection, XSS, CSRF",
+"uyg": "Kendi uygulamana 5 saldırı dene"
+},
+{
+"id": "a6-6",
+"ad": "Güvenlik 2: sırlar ve erişim",
+"hedef": "Anahtar ve yetkiyi güvende tutarsın",
+"kav": "secret, HTTPS, hız sınırı, en az yetki",
+"uyg": "Depodaki sızmış anahtarı bul ve değiştir"
+},
+{
+"id": "a6-7",
+"ad": "CI: her kayıtta otomatik denetim",
+"hedef": "Testleri GitHub'da kendiliğinden çalıştırırsın",
+"kav": "GitHub Actions, build, test, rapor",
+"uyg": "Kırık kodu engelleyen akış kur"
+},
+{
+"id": "a6-8",
+"ad": "Kod inceleme",
+"hedef": "Başkasının ve yapay zekânın kodunu denetlersin",
+"kav": "inceleme listesi, geri bildirim, risk",
+"uyg": "Yapay zekânın yazdığı PR'da 5 sorun bul"
+}
+]
+},
+{
+"id": "a7",
+"hat": "F",
+"ad": "Modern ön yüz: TypeScript ve React",
+"hedef": "Büyüyen ekranları bileşenlere böler, tip güvenli yazarsın.",
+"proje": "",
+"ders": [
+{
+"id": "a7-1",
+"ad": "TypeScript",
+"hedef": "JavaScript'e C#'tan tanıdığın tipleri eklersin",
+"kav": "tip, interface, union, generic",
+"uyg": "Harcama özetini TS'e çevir"
+},
+{
+"id": "a7-2",
+"ad": "React ve bileşen",
+"hedef": "Ekranı yeniden kullanılır parçalara bölersin",
+"kav": "JSX, props, liste, key",
+"uyg": "Ürün kartı bileşeni"
+},
+{
+"id": "a7-3",
+"ad": "Durum: useState",
+"hedef": "Veri değişince ekran kendiliğinden güncellenir",
+"kav": "state, olay, tek yönlü akış",
+"uyg": "Sepet sayacı"
+},
+{
+"id": "a7-4",
+"ad": "Form ve doğrulama",
+"hedef": "Uzun formları yönetirsin",
+"kav": "kontrollü alan, hata mesajı, gönderim",
+"uyg": "Kayıt formu"
+},
+{
+"id": "a7-5",
+"ad": "Sunucu verisi",
+"hedef": "Yükleme, hata ve önbelleği doğru yönetirsin",
+"kav": "useEffect, TanStack Query, önbellek",
+"uyg": "Arama ve sayfalama"
+},
+{
+"id": "a7-6",
+"ad": "Sayfalar ve yönlendirme",
+"hedef": "Çok sayfalı uygulama kurarsın",
+"kav": "router, parametre, korumalı sayfa",
+"uyg": "Giriş gerektiren panel"
+},
+{
+"id": "a7-7",
+"ad": "Paylaşılan durum",
+"hedef": "Uygulama genelindeki durumu düzenlersin",
+"kav": "context, reducer, store",
+"uyg": "Oturum ve tema"
+},
+{
+"id": "a7-8",
+"ad": "Tasarım sistemi",
+"hedef": "Tutarlı ve erişilebilir arayüz kurarsın",
+"kav": "token, bileşen, koyu tema, kontrast",
+"uyg": "6 temel bileşen yaz"
+},
+{
+"id": "a7-9",
+"ad": "Ön yüz testi ve hız",
+"hedef": "Bileşeni dener, gereksiz çizimi azaltırsın",
+"kav": "Testing Library, Playwright, profil",
+"uyg": "En yavaş ekranı hızlandır"
+},
+{
+"id": "a7-10",
+"ad": "Proje: Yönetim paneli",
+"hedef": "Mağazanın yönetim panelini React ile yaparsın",
+"kav": "tablo, süzgeç, grafik, yetki",
+"uyg": "Sunucudaki API'ne bağla"
+}
+]
+},
+{
+"id": "a8",
+"hat": "B",
+"ad": "Node.js, PostgreSQL ve yayın",
+"hedef": "Almanca Akademi'nin temelini kendin kurup internete açarsın.",
+"proje": "almanca",
+"ders": [
+{
+"id": "a8-1",
+"ad": "Node.js ile sunucu",
+"hedef": "Aynı kavramları ikinci dilde uygularsın",
+"kav": "Node, npm, Express/Fastify, middleware",
+"uyg": "Harcama API'sini Node ile yaz"
+},
+{
+"id": "a8-2",
+"ad": "PostgreSQL ile çalışmak",
+"hedef": "SQL Server'dan farklarını bilerek kullanırsın",
+"kav": "pg, havuz, jsonb, returning",
+"uyg": "Şemayı PostgreSQL'e taşı"
+},
+{
+"id": "a8-3",
+"ad": "Üyelik sistemi",
+"hedef": "Kayıt, giriş, e-posta onayı ve şifre yenileme yazarsın",
+"kav": "oturum, token, süre, hız sınırı",
+"uyg": "Güvenli şifre sıfırlama"
+},
+{
+"id": "a8-4",
+"ad": "Roller ve paketler",
+"hedef": "Üyelik türlerini değişikliğe açık kurarsın",
+"kav": "rol, plan, yetki tablosu, admin",
+"uyg": "Yönetici paneli"
+},
+{
+"id": "a8-5",
+"ad": "İçerik ve test motoru",
+"hedef": "Soru bankası ve puanlama yazarsın",
+"kav": "soru tipi, tekrar etmeyen soru, puan",
+"uyg": "90 puanlı seviye sınavı"
+},
+{
+"id": "a8-6",
+"ad": "E-posta, davet ve hatırlatma",
+"hedef": "Zamanlı ve kişiye özel ileti gönderirsin",
+"kav": "kuyruk, şablon, davet bağlantısı",
+"uyg": "5 gün girmeyene hatırlatma"
+},
+{
+"id": "a8-7",
+"ad": "Yayına alma",
+"hedef": "Kodunu internette çalıştırırsın",
+"kav": "Render, Neon, ortam değişkeni, alan adı",
+"uyg": "GitHub'a push → yayında"
+},
+{
+"id": "a8-8",
+"ad": "Docker",
+"hedef": "Uygulamanı her yerde aynı çalıştırırsın",
+"kav": "image, container, compose",
+"uyg": "Sunucu ve veritabanını tek komutla kaldır"
+},
+{
+"id": "a8-9",
+"ad": "Yedek, izleme ve güncelleme",
+"hedef": "Canlı sistemi ayakta tutarsın",
+"kav": "yedekten dönme, log, sıfır kesinti",
+"uyg": "Veritabanını sil ve yedekten geri getir"
+},
+{
+"id": "a8-10",
+"ad": "Proje: Üyelikli öğrenme sitesi",
+"hedef": "Almanca Akademi benzeri siteyi baştan yazarsın",
+"kav": "bütün aşama",
+"uyg": "İlk 3 kullanıcınla dene"
+}
+]
+},
+{
+"id": "a9",
+"hat": "M",
+"ad": "Mobil uygulama",
+"hedef": "React Native ve Expo ile Android ve iPhone uygulaması yaparsın.",
+"proje": "evdas",
+"ders": [
+{
+"id": "a9-1",
+"ad": "React Native ve Expo",
+"hedef": "İlk uygulamanı kendi telefonunda açarsın",
+"kav": "Expo, View, Text, stil",
+"uyg": "Merhaba uygulaması Xiaomi'nde"
+},
+{
+"id": "a9-2",
+"ad": "Ekranlar arası geçiş",
+"hedef": "Sekme ve yığın gezinmesi kurarsın",
+"kav": "Expo Router, sekme, parametre",
+"uyg": "İlan listesi → ilan ayrıntısı"
+},
+{
+"id": "a9-3",
+"ad": "Liste, form ve klavye",
+"hedef": "Telefonda akıcı liste ve form yaparsın",
+"kav": "FlatList, klavye, dokunma",
+"uyg": "Sonsuz kaydırma"
+},
+{
+"id": "a9-4",
+"ad": "Cihaz özellikleri",
+"hedef": "Kamera, konum ve bildirimi izinle kullanırsın",
+"kav": "izin, kamera, konum, push",
+"uyg": "Fotoğraflı ilan"
+},
+{
+"id": "a9-5",
+"ad": "Supabase",
+"hedef": "Hazır sunucu hizmetini güvenli kullanırsın",
+"kav": "auth, tablo, RLS, dosya",
+"uyg": "Satır düzeyinde güvenlik kuralı"
+},
+{
+"id": "a9-6",
+"ad": "Anlık mesajlaşma",
+"hedef": "Gerçek zamanlı sohbet yazarsın",
+"kav": "realtime, okundu bilgisi, engelleme",
+"uyg": "İki telefonla dene"
+},
+{
+"id": "a9-7",
+"ad": "Çevrimdışı ve eşitleme",
+"hedef": "İnternet yokken çalışır, sonra eşitlersin",
+"kav": "yerel veritabanı, kuyruk, çakışma",
+"uyg": "Uçak modunda kayıt ekle"
+},
+{
+"id": "a9-8",
+"ad": "Ses ve medya",
+"hedef": "Ekran kapalıyken de çalan oynatıcı yazarsın",
+"kav": "arka plan ses, çalma listesi, telif",
+"uyg": "Kendi ses dosyalarını çal"
+},
+{
+"id": "a9-9",
+"ad": "Mağazaya çıkmak",
+"hedef": "İmzalı sürüm üretir, inceleme kurallarını bilirsin",
+"kav": "EAS Build, imza, gizlilik, sürüm",
+"uyg": "Android'e APK kur"
+},
+{
+"id": "a9-10",
+"ad": "Proje: Ev arkadaşı uygulaması",
+"hedef": "Evdaş benzeri uygulamayı baştan yazarsın",
+"kav": "bütün aşama",
+"uyg": "İlan, sohbet ve şikâyet akışı"
+}
+]
+},
+{
+"id": "a10",
+"hat": "M",
+"ad": "Masaüstü, belge ve 3B",
+"hedef": "Windows ve Mac uygulaması, belge işleme ve 3B görüntüleme yaparsın.",
+"proje": "evrak",
+"ders": [
+{
+"id": "a10-1",
+"ad": "Hangi platform, hangi araç?",
+"hedef": "İşe göre PWA, MAUI, WPF, Electron ya da Tauri seçersin",
+"kav": "platform karşılaştırması, maliyet",
+"uyg": "Üç proje için karar tablosu yaz"
+},
+{
+"id": "a10-2",
+"ad": ".NET MAUI",
+"hedef": "Tek C# koduyla Windows, Mac ve Android uygulaması yaparsın",
+"kav": "XAML, binding, MVVM",
+"uyg": "Harcama Takip'in penceresi"
+},
+{
+"id": "a10-3",
+"ad": "Electron ve Tauri",
+"hedef": "Web kodunu masaüstü uygulamasına çevirirsin",
+"kav": "ana süreç, dosya erişimi, güvenlik",
+"uyg": "Siteni masaüstüne taşı"
+},
+{
+"id": "a10-4",
+"ad": "Python'a hızlı geçiş",
+"hedef": "Üçüncü dilini iki derste okur hale gelirsin",
+"kav": "liste, sözlük, venv, pip",
+"uyg": "Klasördeki dosyaları düzenleyen betik"
+},
+{
+"id": "a10-5",
+"ad": "PDF işleme",
+"hedef": "PDF okur, birleştirir, yazarsın",
+"kav": "metin katmanı, koordinat, yazı tipi",
+"uyg": "PDF birleştir ve sayfa numarası bas"
+},
+{
+"id": "a10-6",
+"ad": "Word, Excel ve OCR",
+"hedef": "Belgeleri dönüştürür, taramadan metin alırsın",
+"kav": "docx, xlsx, OCR, Türkçe karakter",
+"uyg": "Taranmış sayfadan aranabilir PDF"
+},
+{
+"id": "a10-7",
+"ad": "Kurulum ve otomatik güncelleme",
+"hedef": "Kurulan ve kendini güncelleyen uygulama hazırlarsın",
+"kav": "installer, imza, sürüm, güncelleme",
+"uyg": "Kurulum dosyası üret"
+},
+{
+"id": "a10-8",
+"ad": "3B'nin temeli",
+"hedef": "Üçgen ağlarla modeli ekranda döndürürsün",
+"kav": "köşe, yüz, three.js, kamera, ışık",
+"uyg": "STL dosyası görüntüleyici"
+},
+{
+"id": "a10-9",
+"ad": "3B ölçüm ve kesit",
+"hedef": "Model üzerinde ölçer, kesit alırsın",
+"kav": "normal, ışın, mesafe, kesit düzlemi",
+"uyg": "İki nokta arası mesafe"
+},
+{
+"id": "a10-10",
+"ad": "Proje: Belge uygulaması",
+"hedef": "Evrak benzeri dönüştürücüyü baştan yazarsın",
+"kav": "bütün aşama",
+"uyg": "PDF ↔ Word, birleştirme, OCR"
+}
+]
+},
+{
+"id": "a11",
+"hat": "Y",
+"ad": "Yapay zekâ ile geliştirme",
+"hedef": "Hem yapay zekâyla kod yazar hem uygulamana yapay zekâ koyarsın.",
+"proje": "akademi",
+"ders": [
+{
+"id": "a11-1",
+"ad": "Dil modeli nasıl çalışır?",
+"hedef": "Neyi iyi, neyi kötü yaptığını bilirsin",
+"kav": "token, bağlam, olasılık, uydurma",
+"uyg": "Aynı soruyu 5 kez sor, farkı incele"
+},
+{
+"id": "a11-2",
+"ad": "İyi istek yazmak",
+"hedef": "Tutarlı sonuç veren istekler kurarsın",
+"kav": "rol, örnek, biçim, sınır",
+"uyg": "Fatura özetleyici istek"
+},
+{
+"id": "a11-3",
+"ad": "API'den model çağırmak",
+"hedef": "Uygulamana yapay zekâ eklersin",
+"kav": "API anahtarı, akış, maliyet, hata",
+"uyg": "Konsoldan soru-cevap"
+},
+{
+"id": "a11-4",
+"ad": "Yapılandırılmış çıktı",
+"hedef": "Modelden güvenilir JSON alırsın",
+"kav": "şema, doğrulama, yeniden deneme",
+"uyg": "Faturadan alan çıkarma"
+},
+{
+"id": "a11-5",
+"ad": "Araç kullanan model",
+"hedef": "Modele kendi metotlarını kullandırırsın",
+"kav": "tool use, yetki, onay",
+"uyg": "Veritabanına soru soran yardımcı"
+},
+{
+"id": "a11-6",
+"ad": "RAG: kendi belgelerinle cevap",
+"hedef": "Mevzuatı kaynak göstererek cevaplatırsın",
+"kav": "parçalama, embedding, arama, atıf",
+"uyg": "Kamu ihale rehberi soru-cevabı"
+},
+{
+"id": "a11-7",
+"ad": "Ajanlar",
+"hedef": "Çok adımlı işi denetimli yaptırırsın",
+"kav": "döngü, plan, sınır, MCP",
+"uyg": "Rapor hazırlayan ajan"
+},
+{
+"id": "a11-8",
+"ad": "Yapay zekâ ile kod yazmak",
+"hedef": "Claude Code gibi araçları usta gibi yönetirsin",
+"kav": "görev tanımı, test önce, inceleme",
+"uyg": "Bir özelliği yalnız istekle yaptır, sonra denetle"
+},
+{
+"id": "a11-9",
+"ad": "Kalite ve güvenlik",
+"hedef": "Yapay zekâ özelliğini ölçer ve korursun",
+"kav": "değerlendirme seti, prompt injection, gizlilik",
+"uyg": "20 soruluk ölçüm seti"
+},
+{
+"id": "a11-10",
+"ad": "Proje: Kendi akademin",
+"hedef": "Bu sitenin benzerini kendin yazarsın",
+"kav": "bütün aşama",
+"uyg": "Ders üreten ve sınav yapan uygulama"
+}
+]
+},
+{
+"id": "a12",
+"hat": "U",
+"ad": "Senior yolu",
+"hedef": "Büyük sistemleri tasarlar, kararını savunur, başkasına yol gösterirsin.",
+"proje": "cad",
+"ders": [
+{
+"id": "a12-1",
+"ad": "Mimari seçmek",
+"hedef": "Tek parça, modüler ve mikro servisi yerine göre seçersin",
+"kav": "modüler monolit, sınırlar, bağımlılık",
+"uyg": "Almanca Akademi'nin mimarisini çiz"
+},
+{
+"id": "a12-2",
+"ad": "Domain-Driven Design",
+"hedef": "İş kurallarını kodun merkezine koyarsın",
+"kav": "aggregate, value object, ortak dil",
+"uyg": "İhale sürecini modelle"
+},
+{
+"id": "a12-3",
+"ad": "Tasarım desenleri",
+"hedef": "Bilinen sorunlara bilinen çözümleri uygularsın",
+"kav": "strategy, factory, observer, decorator",
+"uyg": "Üç desenin gereksiz olduğu yeri de bul"
+},
+{
+"id": "a12-4",
+"ad": "Performans",
+"hedef": "Ölçer, darboğazı bulur, düzeltirsin",
+"kav": "profil, bellek, önbellek, N+1",
+"uyg": "Bir isteği 10 kat hızlandır"
+},
+{
+"id": "a12-5",
+"ad": "Ölçeklenme",
+"hedef": "On binlerce kullanıcıya hazırlanırsın",
+"kav": "önbellek, kuyruk, çoğaltma, CDN",
+"uyg": "1.000 eşzamanlı kullanıcı testi"
+},
+{
+"id": "a12-6",
+"ad": "Dağıtık sistemler",
+"hedef": "Ağın güvenilmezliğine göre tasarlarsın",
+"kav": "tekrar deneme, idempotency, tutarlılık",
+"uyg": "İki kez çalışan ödemeyi önle"
+},
+{
+"id": "a12-7",
+"ad": "Bulut ve altyapı",
+"hedef": "Altyapını kodla tanımlarsın",
+"kav": "IaC, container, ağ, maliyet",
+"uyg": "Ortamı sıfırdan tek komutla kur"
+},
+{
+"id": "a12-8",
+"ad": "Gözlemleme ve arıza",
+"hedef": "Canlı arızayı sakin yönetirsin",
+"kav": "metrik, iz, alarm, olay raporu",
+"uyg": "Arıza tatbikatı yap ve raporla"
+},
+{
+"id": "a12-9",
+"ad": "Sistem tasarımı görüşmesi",
+"hedef": "Açık uçlu soruyu düzenli çözersin",
+"kav": "gereksinim, hesap, taslak, ödünleşim",
+"uyg": "45 dakikada müzik uygulaması tasarla"
+},
+{
+"id": "a12-10",
+"ad": "Teknik karar ve iletişim",
+"hedef": "Kararını yazar, ekibi ikna edersin",
+"kav": "ADR, tahmin, risk, mentorluk",
+"uyg": "Bir teknik karar belgesi yaz"
+},
+{
+"id": "a12-11",
+"ad": "Portföy ve Almanya başvurusu",
+"hedef": "İşini Almanya pazarına göre sunarsın",
+"kav": "GitHub, README, Lebenslauf, teknik görüşme",
+"uyg": "Üç projeni vitrine çıkar"
+},
+{
+"id": "a12-12",
+"ad": "Bitirme: Diş tasarım yazılımı",
+"hedef": "3B, yapay zekâ ve masaüstünü tek üründe birleştirirsin",
+"kav": "tarama verisi, ağ işleme, plan, prototip",
+"uyg": "Tarama açan ve ölçen ilk sürüm"
+}
+]
+},
+{
+"id": "a13",
+"hat": "X",
+"ad": "Expert yolu",
+"hedef": "Kullandığın araçların içini bilir, ölçerek karar verir, başkalarının kullanacağı araçları yazarsın.",
+"proje": "kutuphane",
+"ders": [
+{
+"id": "a13-1",
+"ad": "Derleyicinin içi",
+"hedef": "C# kodunun işlemciye kadar yolunu okursun",
+"kav": "IL, JIT, katmanlı derleme, Native AOT",
+"uyg": "Aynı metodun IL kodunu ve iki derleme hızını karşılaştır"
+},
+{
+"id": "a13-2",
+"ad": "Bellek ve çöp toplayıcı",
+"hedef": "Gereksiz bellek ayırmayı bulur ve kaldırırsın",
+"kav": "yığın, öbek, nesiller, Span, nesne havuzu",
+"uyg": "CSV okuyucunun ayırdığı belleği onda bire indir"
+},
+{
+"id": "a13-3",
+"ad": "Eşzamanlılığın derini",
+"hedef": "Yarış durumunu kanıtlar ve önlersin",
+"kav": "bellek modeli, lock, Interlocked, Channel, kilitlenme",
+"uyg": "Üretici ve tüketici kuyruğu yaz, yarışı testle göster"
+},
+{
+"id": "a13-4",
+"ad": "Performans mühendisliği",
+"hedef": "Tahminle değil ölçümle hızlandırırsın",
+"kav": "BenchmarkDotNet, profil, alev grafiği, p99",
+"uyg": "Bir isteğin p99 süresini düşür ve raporla"
+},
+{
+"id": "a13-5",
+"ad": "Veritabanının içi",
+"hedef": "Motorun diskte ve bellekte ne yaptığını bilirsin",
+"kav": "sayfa, B-ağacı, WAL, MVCC, istatistik",
+"uyg": "Küçük bir B-ağacı ve günlük dosyası yaz"
+},
+{
+"id": "a13-6",
+"ad": "Dağıtık uzlaşma",
+"hedef": "Bir sunucu ölse de doğru kalan sistemi kurarsın",
+"kav": "CAP, Raft, lider seçimi, saga, outbox",
+"uyg": "Üç düğümlü lider seçimi benzetimi"
+},
+{
+"id": "a13-7",
+"ad": "Kendi dilini yaz",
+"hedef": "Küçük bir dilin çözümleyicisini ve yorumlayıcısını yazarsın",
+"kav": "sözcük çözümleme, söz dizimi ağacı, yorumlayıcı, source generator",
+"uyg": "Bütçe kuralları için mini dil"
+},
+{
+"id": "a13-8",
+"ad": "Güvenlik uzmanlığı",
+"hedef": "Saldırgan gibi düşünür, savunmayı katman katman kurarsın",
+"kav": "tehdit modeli, kriptografi, tedarik zinciri, sır yönetimi",
+"uyg": "Kendi uygulamana tehdit modeli çıkar"
+},
+{
+"id": "a13-9",
+"ad": "Kütüphane ve API tasarımı",
+"hedef": "Başkalarının yıllarca kullanacağı paketi tasarlarsın",
+"kav": "geriye uyumluluk, sürümleme, NuGet, belge",
+"uyg": "Genel bir API'yi kırmadan değiştir"
+},
+{
+"id": "a13-10",
+"ad": "Çalışırken büyük dönüşüm",
+"hedef": "Sistemi durdurmadan yeniler ve taşırsın",
+"kav": "strangler deseni, kesintisiz veri göçü, özellik bayrağı",
+"uyg": "Kullanılan bir tabloyu kesintisiz ikiye böl"
+},
+{
+"id": "a13-11",
+"ad": "Makale ve kaynak kodu okumak",
+"hedef": "Yeni bilgiyi kaynağından öğrenir ve sınarsın",
+"kav": "bilimsel makale, .NET kaynak kodu, deney tasarımı",
+"uyg": "Bir makalenin fikrini küçük kodla doğrula"
+},
+{
+"id": "a13-12",
+"ad": "Proje: Açık kaynak kütüphane",
+"hedef": "Uzmanlığını herkese açık bir araçla kanıtlarsın",
+"kav": "bütün aşama",
+"uyg": "Mali hesap kütüphaneni NuGet'te yayımla"
+}
+]
+}
+],
+"proje": [
+{
+"id": "harcama",
+"ad": "Harcama Takip",
+"ozet": "Verisini saklayan konsol programı",
+"asama": "a1",
+"arac": "C#, JSON",
+"adim": [
+"Menü ve döngü",
+"Listeye ekleme",
+"Dosyaya kayıt",
+"Türe göre özet",
+"Silme ve tarih"
+]
+},
+{
+"id": "butce",
+"ad": "Bütçe Takip Sistemi",
+"ozet": "Excel okuyup yıl sonu tahmini üretir",
+"asama": "a2",
+"arac": "C#, Excel, xUnit",
+"adim": [
+"Excel'i oku",
+"Ekonomik koda göre grupla",
+"Aylık eğilimi hesapla",
+"2027 tahmini üret",
+"Raporu Excel'e yaz"
+]
+},
+{
+"id": "satinalma",
+"ad": "Satın Alma Veritabanı",
+"ozet": "İhale, teklif, sözleşme, ödeme",
+"asama": "a3",
+"arac": "SQL Server, EF Core",
+"adim": [
+"Şemayı çiz",
+"Kısıtları koy",
+"10 rapor sorgusu",
+"Yetkileri ayır",
+"Yedekten dön"
+]
+},
+{
+"id": "pwa",
+"ad": "Telefona kurulan takip",
+"ozet": "İnternetsiz de açılan web uygulaması",
+"asama": "a4",
+"arac": "HTML, CSS, JavaScript",
+"adim": [
+"Ekranları kur",
+"Tarayıcıda sakla",
+"Çevrimdışı aç",
+"GitHub Pages'te yayınla"
+]
+},
+{
+"id": "medical",
+"ad": "MedicalStore",
+"ozet": "Tıbbi malzeme mağazası, yönetim paneliyle",
+"asama": "a5",
+"arac": "ASP.NET Core, EF Core",
+"adim": [
+"Ürün ve kategori",
+"Sepet ve sipariş",
+"Üyelik ve roller",
+"Yönetim paneli",
+"Test ve yayın"
+]
+},
+{
+"id": "almanca",
+"ad": "Almanca Akademi",
+"ozet": "Üyelikli öğrenme sitesi",
+"asama": "a8",
+"arac": "Node.js, PostgreSQL",
+"adim": [
+"Üyelik ve e-posta",
+"Ders ve video",
+"Tekrarsız soru motoru",
+"Seviye sınavı",
+"Yönetici paneli",
+"Yayın"
+]
+},
+{
+"id": "evdas",
+"ad": "Evdaş",
+"ozet": "Ev arkadaşı bulma uygulaması",
+"asama": "a9",
+"arac": "React Native, Supabase",
+"adim": [
+"İlan ve arama",
+"Eşleşme",
+"Anlık sohbet",
+"Şikâyet ve engelleme",
+"Mağaza sürümü"
+]
+},
+{
+"id": "harman",
+"ad": "Harman",
+"ozet": "Kendi dosyaların ve resmî API'lerle müzik uygulaması",
+"asama": "a9",
+"arac": "React Native, ses",
+"adim": [
+"Oynatıcı",
+"Arka planda çalma",
+"Çalma listesi",
+"Günlük listeler",
+"Masaüstü sürümü"
+]
+},
+{
+"id": "evrak",
+"ad": "Evrak",
+"ozet": "Belge dönüştürme ve PDF düzenleme",
+"asama": "a10",
+"arac": "Python, masaüstü",
+"adim": [
+"PDF birleştir, böl",
+"Word ve Excel'e çevir",
+"OCR",
+"PDF üzerinde düzenleme",
+"Kurulum ve güncelleme"
+]
+},
+{
+"id": "akademi",
+"ad": "Yazılım Akademisi",
+"ozet": "Şu an kullandığın bu site",
+"asama": "a11",
+"arac": "JavaScript, Claude",
+"adim": [
+"Ders ve ilerleme",
+"Kod atölyesi",
+"Mentor",
+"Sınav üretimi",
+"Tekrar sistemi"
+]
+},
+{
+"id": "cad",
+"ad": "Diş tasarım yazılımı",
+"ozet": "Tarama açan, ölçen, tasarlayan 3B program",
+"asama": "a12",
+"arac": "3B, C#, yapay zekâ",
+"adim": [
+"STL ve PLY aç",
+"Döndür, ölç, kesit al",
+"Kenar çizgisi bul",
+"Altyapı taslağı üret",
+"Freze için dışa aktar"
+]
+},
+{
+"id": "kutuphane",
+"ad": "Açık kaynak kütüphane",
+"ozet": "Başkalarının kullandığı, ölçülmüş bir .NET paketi",
+"asama": "a13",
+"arac": ".NET, NuGet, BenchmarkDotNet",
+"adim": [
+"Sorunu ve genel API'yi tasarla",
+"Çekirdeği testlerle yaz",
+"Ölç ve hızlandır",
+"Belge ve örnekleri hazırla",
+"NuGet'te yayımla, geri bildirimi yönet"
+]
+}
+]
+}

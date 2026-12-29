@@ -1,0 +1,17 @@
+/* Testler için sahte Google Drive ve yapay zekâ. Gerçek hesaplara dokunulmaz. */
+import http from "node:http";
+import crypto from "node:crypto";
+import fs from "node:fs";
+export const { privateKey, publicKey } = crypto.generateKeyPairSync("rsa", { modulusLength: 2048, publicKeyEncoding: { type: "spki", format: "pem" }, privateKeyEncoding: { type: "pkcs8", format: "pem" } });
+export const T = { dosya: new Map(), son: null, drive403: false, yz: 200, klasor: "klasor-kimligi-123", paylasik: false };
+export const ekle = (ad, veri, i = T.dosya.size, ust = T.klasor) => { const id = "dosya-" + crypto.randomBytes(8).toString("hex"); T.dosya.set(id, { id, ust, name: ad, mimeType: /mp4$/.test(ad) ? "video/mp4" : "application/json", veri, size: String(veri.length), md5Checksum: crypto.createHash("md5").update(veri).digest("hex"), createdTime: "2026-12-29T10:00:00Z", modifiedTime: new Date(1e12 + i * 1000).toISOString() }); return id; };
+export const sunucu = http.createServer(async (i, y) => {
+  const u = new URL(i.url, "http://x"); let g = ""; for await (const p of i) g += p; const js = (d, o) => { y.writeHead(d, { "content-type": "application/json" }); y.end(JSON.stringify(o)); };
+  if (u.pathname === "/token") { const [a, b, c] = new URLSearchParams(g).get("assertion").split("."); return crypto.verify("sha256", Buffer.from(a + "." + b), publicKey, Buffer.from(c, "base64url")) && /drive\.readonly$/.test(JSON.parse(Buffer.from(b, "base64url")).scope) ? js(200, { access_token: "gizli-jeton" }) : js(400, { error: "invalid_grant" }); }
+  if (u.pathname === "/yz") { T.son = JSON.parse(g); if (T.yz !== 200) { y.setHeader("retry-after", "1"); const d = T.yz; T.yz = 200; return js(d, {}); } y.writeHead(200, { "content-type": "text/event-stream" }); const m = T.son.messages.at(-1).content, c = T.cevap?.(m) || "Merhaba, `int` tam sayıdır."; for (const p of c.match(/[\s\S]{1,40}/g)) y.write("data: " + JSON.stringify({ choices: [{ delta: { content: p } }] }) + "\n\n"); return y.end("data: [DONE]\n\n"); }
+  if (i.headers.authorization !== "Bearer gizli-jeton") return js(401, {}); if (T.drive403) return js(403, { error: { message: "accessNotConfigured" } });
+  if (u.pathname === "/files") { const q = u.searchParams.get("q"); if (q.startsWith("sharedWithMe")) return js(200, { files: T.paylasik ? [{ id: T.klasor }] : [] }); const ust = /'([^']+)' in parents/.exec(q)[1], alt = ust === T.klasor ? [{ id: "alt-klasor-backend", name: "Backend", mimeType: "application/vnd.google-apps.folder" }, { id: T.klasor, name: "dongu", mimeType: "application/vnd.google-apps.folder" }] : []; return js(200, { files: [...alt, ...[...T.dosya.values()].filter(f => f.ust === ust).map(({ veri, ...f }) => f)] }); }
+  const f = T.dosya.get(u.pathname.split("/")[2]); if (!f) return js(404, {}); const m = /^bytes=(\d*)-(\d*)$/.exec(i.headers.range || ""), n = f.veri.length; let a = 0, b = n - 1; if (m) { a = m[1] ? +m[1] : n - +m[2]; if (m[1] && m[2]) b = Math.min(b, +m[2]); if (a >= n) { y.writeHead(416, { "content-range": `bytes */${n}` }); return y.end(); } }
+  y.writeHead(m ? 206 : 200, { "content-length": b - a + 1, ...(m ? { "content-range": `bytes ${a}-${b}/${n}` } : {}) }); y.end(f.veri.subarray(a, b + 1));
+});
+export const ornekDers = id => Buffer.from(JSON.stringify({ id, ozet: ["Özet"], kod: [], sorular: [{ s: "Soru", sec: ["1", "2", "3", "4"], d: 0, a: "Çünkü", k: "Konu" }], kartlar: [["ön", "arka"]], gorev: { metin: "m", ipucu: "i", cozum: "c", olcut: "o" }, bolum: [[0, "Giriş"]], metin: [[0, "Merhaba"]], sure: 10 }));

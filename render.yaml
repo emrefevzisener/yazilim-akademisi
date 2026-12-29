@@ -1,0 +1,17 @@
+# Render bu tarife göre siteyi kurar. Depoya yeni sürüm gelince kendiliğinden güncellenir.
+services:
+  - type: web
+    name: yazilim-akademim
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci --omit=dev --ignore-scripts
+    startCommand: node src/sunucu.js
+    healthCheckPath: /saglik
+    envVars:
+      - { key: NODE_ENV, value: production }
+      - { key: SECRET_KEY, generateValue: true }
+      - { key: DATABASE_URL, sync: false }        # Neon bağlantı adresi
+      - { key: GOOGLE_DRIVE_KEY, sync: false }    # klasörü okuyan hizmet hesabının JSON anahtarı
+      - { key: GROQ_API_KEY, sync: false }        # ücretsiz yapay zekâ anahtarı
+      # İsteğe bağlı: DRIVE_KLASOR (boşsa hizmet hesabıyla paylaşılan klasörler okunur), ANTHROPIC_API_KEY (ücretli Claude), SIFRE_SIFIRLA=evet (şifre unutulursa, sonra silinir)
