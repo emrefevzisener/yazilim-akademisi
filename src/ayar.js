@@ -17,10 +17,18 @@ const google = (() => {
   try { const j = JSON.parse(t[0] === "{" ? t : Buffer.from(t, "base64").toString("utf8")); crypto.createPrivateKey(j.private_key); return { eposta: j.client_email, anahtar: j.private_key }; }
   catch { return { hata: "GOOGLE_DRIVE_KEY okunamadı. JSON dosyasının tamamını { ile } arasında yapıştır." }; }
 })();
+/* Neon'dan "psql 'postgresql://...'" biçiminde ya da tırnaklı kopyalanan adresin içinden yalnız adres alınır */
+const dbAdres = (() => {
+  const t = (e.DATABASE_URL || "").trim(); if (!t && !canli) return "postgres://localhost/yazilim";
+  const m = /postgres(?:ql)?:\/\/[^\s'"]+/.exec(t); if (!m) dur("DATABASE_URL bir Neon adresi değil. Neon'da Connect düğmesinden postgresql:// ile başlayan adresi kopyalayıp Render > Environment sayfasında bu kutuya yapıştır.");
+  if (/\*{3,}/.test(m[0])) dur("DATABASE_URL içindeki şifre yıldızlı kopyalanmış. Neon'da önce Show password de, sonra kopyala.");
+  try { const u = new URL(m[0]); if (!u.password || !u.hostname.includes(".") && canli && u.hostname !== "localhost") throw 0; } catch { dur("DATABASE_URL eksik kopyalanmış görünüyor. Neon'dan adresin tamamını yeniden kopyala."); }
+  return m[0];
+})();
 export const ayar = {
   canli, adres, port: +(e.PORT || 3000), render: !!e.RENDER,
   /* Neon sertifikası her zaman doğrulanır */
-  db: (e.DATABASE_URL || "postgres://localhost/yazilim").replace(/sslmode=(require|prefer|verify-ca)\b/, "sslmode=verify-full"),
+  db: dbAdres.replace(/sslmode=(require|prefer|verify-ca)\b/, "sslmode=verify-full"),
   anahtar: crypto.createHash("sha256").update(e.SECRET_KEY || "yalniz-gelistirme").digest(),
   google, klasor: (e.DRIVE_KLASOR || "").trim(),
   driveUrl: !canli && e.DRIVE_URL || "https://www.googleapis.com/drive/v3", jetonUrl: !canli && e.GOOGLE_TOKEN_URL || "https://oauth2.googleapis.com/token",
