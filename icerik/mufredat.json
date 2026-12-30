@@ -1142,6 +1142,141 @@
 "uyg": "Mali hesap kütüphaneni NuGet'te yayımla"
 }
 ]
+},
+{
+"id": "a14",
+"hat": "Y",
+"ad": "Kendi yapay zekânı yaz",
+"hedef": "Claude gibi bir yapay zekânın veriden sohbete kadar nasıl tasarlandığını bilir, küçüğünü sıfırdan kendin yazarsın.",
+"proje": "asistan",
+"ders": [
+{
+"id": "a14-1",
+"ad": "Claude gibi bir yapay zekânın haritası",
+"hedef": "Bir yapay zekânın hangi parçalardan oluştuğunu ve nasıl yapıldığını anlatabilirsin",
+"kav": "sonraki sözcük tahmini, öğrenme, asistan eğitimi, ürün katmanı",
+"uyg": "Sözcük sayan ilk minik modelini yaz"
+},
+{
+"id": "a14-2",
+"ad": "C# bilene Python ve NumPy",
+"hedef": "Model kodunu okuyacak ve yazacak kadar Python öğrenirsin",
+"kav": "liste, fonksiyon, dizi, vektörel işlem",
+"uyg": "Bir tabloyu döngüsüz topla ve çarp"
+},
+{
+"id": "a14-3",
+"ad": "Tokenizer: metni sayıya çevirmek",
+"hedef": "Metni modelin okuyacağı parçalara bölen aracı yazarsın",
+"kav": "token, BPE, sözlük, Türkçe ekler",
+"uyg": "Kendi BPE tokenizer'ını eğit"
+},
+{
+"id": "a14-4",
+"ad": "Öğrenmenin matematiği",
+"hedef": "Modelin hatasından nasıl öğrendiğini elle hesaplarsın",
+"kav": "vektör, matris, softmax, kayıp, türev",
+"uyg": "Bir parametreyi elle eğit"
+},
+{
+"id": "a14-5",
+"ad": "Sinir ağını sıfırdan yaz",
+"hedef": "Hazır kütüphane olmadan öğrenen bir ağ kurarsın",
+"kav": "katman, aktivasyon, geri yayılım, gradyan inişi",
+"uyg": "NumPy ile küçük bir ağ eğit"
+},
+{
+"id": "a14-6",
+"ad": "Embedding: anlamı sayıya dökmek",
+"hedef": "Sözcüklerin yakınlığını sayılarla ölçersin",
+"kav": "vektör, benzerlik, konum bilgisi",
+"uyg": "Benzer ihale terimlerini bulan arama"
+},
+{
+"id": "a14-7",
+"ad": "Dikkat mekanizması",
+"hedef": "Modelin cümlede nereye baktığını hesaplar ve çizersin",
+"kav": "sorgu, anahtar, değer, maske, çok başlı dikkat",
+"uyg": "Dikkat tablosunu elle hesapla, kodla doğrula"
+},
+{
+"id": "a14-8",
+"ad": "Transformer'ı kur",
+"hedef": "Büyük dil modellerinin iskeletini satır satır yazarsın",
+"kav": "blok, artık bağlantı, normalizasyon, ileri besleme",
+"uyg": "Çalışan mini GPT iskeleti"
+},
+{
+"id": "a14-9",
+"ad": "Veri: modelin okulu",
+"hedef": "Eğitim verisini toplar, temizler ve yasal sınırlarını bilirsin",
+"kav": "temizleme, tekrar ayıklama, telif, kişisel veri",
+"uyg": "Kendi metinlerinden temiz bir veri kümesi"
+},
+{
+"id": "a14-10",
+"ad": "Ön eğitim: mini GPT'ni eğit",
+"hedef": "Kendi modelini eğitir, öğrenip öğrenmediğini grafikten okursun",
+"kav": "PyTorch, optimizer, öğrenme hızı, kayıp eğrisi, aşırı ezber",
+"uyg": "Türkçe metin üreten küçük bir model"
+},
+{
+"id": "a14-11",
+"ad": "Ölçek, donanım ve maliyet",
+"hedef": "Model büyüyünce sürenin ve paranın nasıl arttığını hesaplarsın",
+"kav": "parametre, GPU, ölçekleme yasaları, paralel eğitim",
+"uyg": "Üç model boyu için bellek ve maliyet hesabı"
+},
+{
+"id": "a14-12",
+"ad": "Tahminciden asistana",
+"hedef": "Metin tamamlayan modeli soruya cevap veren asistana çevirirsin",
+"kav": "ince ayar, SFT, insan geri bildirimi, DPO, LoRA",
+"uyg": "Küçük bir açık modeli kendi örneklerinle ince ayarla"
+},
+{
+"id": "a14-13",
+"ad": "Karakter ve ilkeler",
+"hedef": "Yapay zekânın nasıl davranacağını yazılı ilkelerle tasarlarsın",
+"kav": "anayasa yaklaşımı, dürüstlük, yardımseverlik, reddetme sınırı",
+"uyg": "Kendi asistanına bir sayfalık ilke metni ve 20 sınama"
+},
+{
+"id": "a14-14",
+"ad": "Düşünen ve araç kullanan model",
+"hedef": "Adım adım düşünen, hesap makinesi ve arama kullanan sistemi kurarsın",
+"kav": "akıl yürütme, pekiştirmeli öğrenme, araç çağrısı, ajan döngüsü",
+"uyg": "Hesap yapan ve belge arayan asistan döngüsü"
+},
+{
+"id": "a14-15",
+"ad": "Ölçme ve güvenlik",
+"hedef": "Modelin iyi ve güvenli olduğunu sayılarla gösterirsin",
+"kav": "değerlendirme seti, uydurma, kırmızı takım, önyargı",
+"uyg": "Modelin için bir değerlendirme raporu"
+},
+{
+"id": "a14-16",
+"ad": "Hızlı ve ucuz sunmak",
+"hedef": "Modeli az bellekle, hızlı cevap verecek biçimde yayınlarsın",
+"kav": "KV önbelleği, nicemleme, toplu işleme, akış",
+"uyg": "Aynı modeli iki ayarla çalıştırıp hızını ölç"
+},
+{
+"id": "a14-17",
+"ad": "Asistanın ürün tasarımı",
+"hedef": "Modelin çevresindeki uygulamayı uçtan uca tasarlarsın",
+"kav": "sistem istemi, bağlam, hafıza, izin, arayüz",
+"uyg": "Asistanının mimari çizimi ve karar kaydı"
+},
+{
+"id": "a14-18",
+"ad": "Proje: Kendi yapay zekâ asistanın",
+"hedef": "Verisi, modeli, ilkeleri ve arayüzü senin olan bir asistan yayınlarsın",
+"kav": "bütün aşama",
+"uyg": "Asistanını kur, ölç, yayınla ve belgesini yaz"
+}
+]
 }
 ],
 "proje": [
@@ -1311,6 +1446,20 @@
 "Ölç ve hızlandır",
 "Belge ve örnekleri hazırla",
 "NuGet'te yayımla, geri bildirimi yönet"
+]
+},
+{
+"id": "asistan",
+"ad": "Kendi yapay zekâ asistanın",
+"ozet": "Tokenizer'dan arayüze kadar parçalarını bildiğin, ölçülmüş bir asistan",
+"asama": "a14",
+"arac": "Python, NumPy, PyTorch, küçük bir açık model, Web API",
+"adim": [
+"Amacı, ilkeleri ve ölçütleri yaz",
+"Mini GPT'ni sıfırdan yaz ve eğit",
+"Açık bir modeli kendi örneklerinle ince ayarla",
+"Araç, hafıza ve güvenlik sınırlarını ekle",
+"Değerlendirme setiyle ölç, hatalarını belgeleyip yayınla"
 ]
 }
 ]
