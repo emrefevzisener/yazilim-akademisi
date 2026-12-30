@@ -1147,7 +1147,7 @@
 "id": "a14",
 "hat": "Y",
 "ad": "Kendi yapay zekânı yaz",
-"hedef": "Claude gibi bir yapay zekânın veriden sohbete kadar nasıl tasarlandığını bilir, küçüğünü sıfırdan kendin yazarsın.",
+"hedef": "Claude gibi bir yapay zekânın veriden sohbete nasıl tasarlandığını bilir, tek cümlelik istekten çalışan uygulama üreten kendi yapay zekânı kurarsın.",
 "proje": "asistan",
 "ders": [
 {
@@ -1271,10 +1271,87 @@
 },
 {
 "id": "a14-18",
-"ad": "Proje: Kendi yapay zekâ asistanın",
-"hedef": "Verisi, modeli, ilkeleri ve arayüzü senin olan bir asistan yayınlarsın",
+"ad": "Uygulama yapan yapay zekâ nasıl çalışır?",
+"hedef": "Tek cümlelik istekten çalışan uygulamaya giden döngüyü kurarsın",
+"kav": "ajan, beyin, eller, masa, göz, denetim döngüsü",
+"uyg": "Hatasını kendi bulan minik ajanı çalıştır"
+},
+{
+"id": "a14-19",
+"ad": "Güvenli çalışma alanı",
+"hedef": "Ajanın bilgisayarına zarar veremeyeceği kapalı bir masa kurarsın",
+"kav": "sandbox, container, izin, ağ sınırı, sır saklama",
+"uyg": "Ajanını ağı kapalı bir kapsayıcıda çalıştır"
+},
+{
+"id": "a14-20",
+"ad": "İstekten plana: ne yapılacağını anlamak",
+"hedef": "Belirsiz bir isteği ekranlara, verilere ve ölçütlere bölen adımı yazarsın",
+"kav": "gereksinim, soru sorma, plan, kabul ölçütü",
+"uyg": "Tek cümleden plan çıkaran adım"
+},
+{
+"id": "a14-21",
+"ad": "Büyük projede yolunu bulmak",
+"hedef": "Ajanın yüzlerce dosya içinde doğru yeri bulmasını sağlarsın",
+"kav": "kod arama, bağlam yönetimi, özetleme, proje notu",
+"uyg": "Hazır bir projede hata bulup düzelten ajan"
+},
+{
+"id": "a14-22",
+"ad": "Yaz, çalıştır, sına, düzelt",
+"hedef": "Kodu derleyen, testleri okuyan ve hatasını düzelten döngüyü sağlamlaştırırsın",
+"kav": "derleme, otomatik test, hata okuma, geri alma, Git",
+"uyg": "Testleri geçene kadar düzelten ajan"
+},
+{
+"id": "a14-23",
+"ad": "Tasarım zevki: güzel arayüz üreten yapay zekâ",
+"hedef": "Ajanına tasarım kuralları verir, ekran görüntüsüyle kendini denetletirsin",
+"kav": "tasarım sistemi, renk, yazı, hiza, erişilebilirlik, ekran görüntüsü",
+"uyg": "Aynı uygulamayı kurallı ve kuralsız ürettir, karşılaştır"
+},
+{
+"id": "a14-24",
+"ad": "Veritabanlı tam uygulama ürettirmek",
+"hedef": "Ajanın veritabanı, sunucu, giriş ve arayüzü birlikte kurar",
+"kav": "şablon, şema, API, kimlik doğrulama, güvenlik taraması",
+"uyg": "Tek istekle üyelikli ihale takip sitesi"
+},
+{
+"id": "a14-25",
+"ad": "Önizleme ve yayın",
+"hedef": "Üretilen uygulamayı canlı gösterir, web, telefon ve Windows için paketlersin",
+"kav": "canlı önizleme, derleme hattı, sürüm, geri dönüş",
+"uyg": "Bir düğmeyle yayınlanan uygulama"
+},
+{
+"id": "a14-26",
+"ad": "Uzun işler ve yardımcı ajanlar",
+"hedef": "Büyük işi parçalara böler, yapan ile denetleyeni ayırırsın",
+"kav": "görev listesi, alt ajan, denetçi, hafıza, maliyet sınırı",
+"uyg": "Yapan ve denetleyen iki ajanlı düzen"
+},
+{
+"id": "a14-27",
+"ad": "Kod yazmayı daha iyi öğretmek",
+"hedef": "Açık bir modeli başarılı çözümlerle ince ayarlayıp gelişmeyi ölçersin",
+"kav": "çözüm verisi, testten ödül, LoRA, GRPO, ezber tehlikesi",
+"uyg": "Küçük bir kod modelini kendi testlerinle geliştir"
+},
+{
+"id": "a14-28",
+"ad": "Ne kadar iyi? Uygulama yapma sınavı",
+"hedef": "Ajanını görev setiyle ölçer, hatalarından düzeltme listesi çıkarırsın",
+"kav": "görev seti, başarı oranı, süre, maliyet, SWE-bench ve sınırları",
+"uyg": "10 görevlik kendi sınavın ve sonuç tablosu"
+},
+{
+"id": "a14-29",
+"ad": "Proje: Uygulama yapan kendi yapay zekân",
+"hedef": "İsteği anlayan, tasarlayan, yazan, sınayan ve yayınlayan asistanını tamamlarsın",
 "kav": "bütün aşama",
-"uyg": "Asistanını kur, ölç, yayınla ve belgesini yaz"
+"uyg": "10 istekten en az 8'inde çalışan uygulama üret"
 }
 ]
 }
@@ -1450,16 +1527,16 @@
 },
 {
 "id": "asistan",
-"ad": "Kendi yapay zekâ asistanın",
-"ozet": "Tokenizer'dan arayüze kadar parçalarını bildiğin, ölçülmüş bir asistan",
+"ad": "Uygulama yapan kendi yapay zekân",
+"ozet": "İsteği okuyan, tasarlayan, kodlayan, sınayan ve yayınlayan asistan",
 "asama": "a14",
-"arac": "Python, NumPy, PyTorch, küçük bir açık model, Web API",
+"arac": "C#, Python, PyTorch, değiştirilebilir bir model, Docker, React",
 "adim": [
-"Amacı, ilkeleri ve ölçütleri yaz",
-"Mini GPT'ni sıfırdan yaz ve eğit",
-"Açık bir modeli kendi örneklerinle ince ayarla",
-"Araç, hafıza ve güvenlik sınırlarını ekle",
-"Değerlendirme setiyle ölç, hatalarını belgeleyip yayınla"
+"Mini GPT'ni sıfırdan yaz, eğit ve içini anla",
+"Beyin, eller, masa ve göz: ajanın çekirdeğini kur",
+"Planlama, tasarım kuralları ve ekran görüntüsüyle denetimi ekle",
+"Veritabanlı uygulamayı üretip önizlet ve yayınlat",
+"10 istekle sına: en az 8'i çalışsın, sonuçları belgeleyip yayınla"
 ]
 }
 ]
