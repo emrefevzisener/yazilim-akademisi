@@ -4,6 +4,7 @@ Tek üyelikli eğitim sitesi. Videolar ve ders dosyaları Google Drive'daki **Ya
 
 ## Nasıl çalışır?
 - Klasöre ya da Backend, Database, Frontend, Mobile alt klasörlerinden birine `a2-1.mp4` ve `a2-1.json` birlikte konunca ders en geç 3 dakika içinde siteye gelir. Yeni sürüm yayınlamak gerekmez.
+- Büyük video, kalitesi bozulmadan bayt parçalarına bölünebilir: `a2-4.mp4.p1-2` ve `a2-4.mp4.p2-2` (parça numarası, toplam parça; en çok 9). Parçaların hepsi gelince site onları tek video olarak oynatır; aynı dersin `a2-4.mp4` dosyası da varsa parçalı olan kullanılır.
 - Üyelik formu yoktur. İlk açılışta sunucu günlüğüne (Render > Logs) tek kullanımlık bir kurulum bağlantısı yazılır.
 - Şifre unutulursa Render'da `SIFRE_SIFIRLA` değişkenine `evet` yaz, site yeniden başlayınca günlükteki bağlantıyı aç, sonra değişkeni sil.
 
